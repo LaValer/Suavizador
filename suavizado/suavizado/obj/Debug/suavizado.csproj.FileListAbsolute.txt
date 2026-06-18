@@ -1,0 +1,8 @@
+C:\Users\HP\OneDrive\Documentos\Visual Studio 2012\Projects\suavizado\suavizado\bin\Debug\suavizado.exe.config
+C:\Users\HP\OneDrive\Documentos\Visual Studio 2012\Projects\suavizado\suavizado\obj\Debug\suavizado.Properties.Resources.resources
+C:\Users\HP\OneDrive\Documentos\Visual Studio 2012\Projects\suavizado\suavizado\obj\Debug\suavizado.csproj.GenerateResource.Cache
+C:\Users\HP\OneDrive\Documentos\Visual Studio 2012\Projects\suavizado\suavizado\bin\Debug\suavizado.exe
+C:\Users\HP\OneDrive\Documentos\Visual Studio 2012\Projects\suavizado\suavizado\bin\Debug\suavizado.pdb
+C:\Users\HP\OneDrive\Documentos\Visual Studio 2012\Projects\suavizado\suavizado\obj\Debug\suavizado.exe
+C:\Users\HP\OneDrive\Documentos\Visual Studio 2012\Projects\suavizado\suavizado\obj\Debug\suavizado.pdb
+C:\Users\HP\OneDrive\Documentos\Visual Studio 2012\Projects\suavizado\suavizado\obj\Debug\suavizado.csprojResolveAssemblyReference.cache

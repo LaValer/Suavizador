@@ -1,0 +1,9 @@
+C:\Users\HP\OneDrive\Documentos\Visual Studio 2012\Projects\claseExtra\claseExtra\bin\Debug\claseExtra.exe.config
+C:\Users\HP\OneDrive\Documentos\Visual Studio 2012\Projects\claseExtra\claseExtra\bin\Debug\claseExtra.exe
+C:\Users\HP\OneDrive\Documentos\Visual Studio 2012\Projects\claseExtra\claseExtra\bin\Debug\claseExtra.pdb
+C:\Users\HP\OneDrive\Documentos\Visual Studio 2012\Projects\claseExtra\claseExtra\obj\Debug\claseExtra.csprojResolveAssemblyReference.cache
+C:\Users\HP\OneDrive\Documentos\Visual Studio 2012\Projects\claseExtra\claseExtra\obj\Debug\claseExtra.Form1.resources
+C:\Users\HP\OneDrive\Documentos\Visual Studio 2012\Projects\claseExtra\claseExtra\obj\Debug\claseExtra.Properties.Resources.resources
+C:\Users\HP\OneDrive\Documentos\Visual Studio 2012\Projects\claseExtra\claseExtra\obj\Debug\claseExtra.csproj.GenerateResource.Cache
+C:\Users\HP\OneDrive\Documentos\Visual Studio 2012\Projects\claseExtra\claseExtra\obj\Debug\claseExtra.exe
+C:\Users\HP\OneDrive\Documentos\Visual Studio 2012\Projects\claseExtra\claseExtra\obj\Debug\claseExtra.pdb

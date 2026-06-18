@@ -1,0 +1,9 @@
+C:\Users\HP\OneDrive\Documentos\Visual Studio 2012\Projects\clasificacionTexturas\clasificacionTexturas\bin\Debug\clasificacionTexturas.exe.config
+C:\Users\HP\OneDrive\Documentos\Visual Studio 2012\Projects\clasificacionTexturas\clasificacionTexturas\obj\Debug\clasificacionTexturas.csprojResolveAssemblyReference.cache
+C:\Users\HP\OneDrive\Documentos\Visual Studio 2012\Projects\clasificacionTexturas\clasificacionTexturas\obj\Debug\clasificacionTexturas.Form1.resources
+C:\Users\HP\OneDrive\Documentos\Visual Studio 2012\Projects\clasificacionTexturas\clasificacionTexturas\obj\Debug\clasificacionTexturas.Properties.Resources.resources
+C:\Users\HP\OneDrive\Documentos\Visual Studio 2012\Projects\clasificacionTexturas\clasificacionTexturas\obj\Debug\clasificacionTexturas.csproj.GenerateResource.Cache
+C:\Users\HP\OneDrive\Documentos\Visual Studio 2012\Projects\clasificacionTexturas\clasificacionTexturas\bin\Debug\clasificacionTexturas.exe
+C:\Users\HP\OneDrive\Documentos\Visual Studio 2012\Projects\clasificacionTexturas\clasificacionTexturas\bin\Debug\clasificacionTexturas.pdb
+C:\Users\HP\OneDrive\Documentos\Visual Studio 2012\Projects\clasificacionTexturas\clasificacionTexturas\obj\Debug\clasificacionTexturas.exe
+C:\Users\HP\OneDrive\Documentos\Visual Studio 2012\Projects\clasificacionTexturas\clasificacionTexturas\obj\Debug\clasificacionTexturas.pdb

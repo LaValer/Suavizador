@@ -1,0 +1,8 @@
+C:\Users\HP\OneDrive\Documentos\Visual Studio 2012\Projects\a)clasificacion\a)clasificacion\bin\Debug\a)clasificacion.exe.config
+C:\Users\HP\OneDrive\Documentos\Visual Studio 2012\Projects\a)clasificacion\a)clasificacion\obj\Debug\a_clasificacion.Properties.Resources.resources
+C:\Users\HP\OneDrive\Documentos\Visual Studio 2012\Projects\a)clasificacion\a)clasificacion\obj\Debug\a)clasificacion.csproj.GenerateResource.Cache
+C:\Users\HP\OneDrive\Documentos\Visual Studio 2012\Projects\a)clasificacion\a)clasificacion\bin\Debug\a)clasificacion.exe
+C:\Users\HP\OneDrive\Documentos\Visual Studio 2012\Projects\a)clasificacion\a)clasificacion\bin\Debug\a)clasificacion.pdb
+C:\Users\HP\OneDrive\Documentos\Visual Studio 2012\Projects\a)clasificacion\a)clasificacion\obj\Debug\a)clasificacion.exe
+C:\Users\HP\OneDrive\Documentos\Visual Studio 2012\Projects\a)clasificacion\a)clasificacion\obj\Debug\a)clasificacion.pdb
+C:\Users\HP\OneDrive\Documentos\Visual Studio 2012\Projects\a)clasificacion\a)clasificacion\obj\Debug\a)clasificacion.csprojResolveAssemblyReference.cache
